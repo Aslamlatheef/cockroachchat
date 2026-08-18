@@ -1,0 +1,46 @@
+name: mesh_network_app
+description: A private mesh network app with messaging, audio casting, and internet sharing.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Networking & Mesh
+  wifi_iot: ^0.3.15
+  connectivity_plus: ^5.0.2
+  network_info_plus: ^4.1.0
+  
+  # Bluetooth
+  flutter_bluetooth_serial: ^0.4.0
+  
+  # Audio
+  just_audio: ^0.9.36
+  record: ^5.0.4
+  audio_session: ^0.1.18
+  
+  # Messaging & Storage
+  shared_preferences: ^2.2.2
+  uuid: ^4.2.1
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  flutter_slidable: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
